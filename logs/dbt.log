@@ -1,0 +1,30 @@
+[0m14:29:58.440161 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024D3DD622D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024D3DD61E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024D3DD62710>]}
+
+
+============================== 14:29:58.454725 | 8b66bc03-dcf6-4f2f-a40c-190dee5aaf5a ==============================
+[0m14:29:58.454725 [info ] [MainThread]: Running with dbt=1.10.8
+[0m14:29:58.454725 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\padac\\.dbt', 'log_path': 'logs', 'version_check': 'True', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt init jaffle_shop', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m14:29:58.454725 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\padac\.dbt
+[0m14:29:58.470483 [debug] [MainThread]: Starter project path: D:\project\dev\playground\Lib\site-packages\dbt\include\starter_project
+[0m14:29:58.470483 [info ] [MainThread]: 
+Your new dbt project "jaffle_shop" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:29:58.470483 [info ] [MainThread]: Setting up your profile.
+[0m14:37:51.294697 [info ] [MainThread]: Profile jaffle_shop written to C:\Users\padac\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m14:37:51.294697 [debug] [MainThread]: Command `dbt init` succeeded at 14:37:51.294697 after 472.93 seconds
+[0m14:37:51.294697 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024D3DD87E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024D37364110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024D3DBB24D0>]}
+[0m14:37:51.294697 [debug] [MainThread]: Flushing usage events
+[0m14:37:52.568964 [debug] [MainThread]: An error was encountered while trying to flush usage events
